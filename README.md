@@ -66,7 +66,11 @@ I'm passionate about technology, software development, and building practical so
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/kavinash-profile.jpeg" width="230" alt="Kavinash K - Professional Profile Photo"/>
+<img
+  src="./KAVINASH%20PROFESSIONAL%20PHOTO.jpeg"
+  width="230"
+  alt="Kavinash K - Professional Profile Photo"
+/>
 
 <br/><br/>
 
