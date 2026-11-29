@@ -1,4 +1,3 @@
-
 <!-- =========================================================
      KAVINASH K | GITHUB PROFILE README
      Premium Pink Edition
@@ -67,11 +66,8 @@ I'm passionate about technology, software development, and building practical so
 
 <td width="35%" align="center" valign="middle">
 
-<img
-  src="./assets/kavinash-profile.jpeg"
-  width="230"
-  alt="Kavinash K - Professional Photo"
-/>
+<img src="./assets/kavinash-profile.jpeg" width="230" alt="Kavinash K - Professional Profile Photo"/>
+
 <br/><br/>
 
 <strong>KAVINASH K</strong>
