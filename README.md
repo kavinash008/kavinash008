@@ -67,8 +67,11 @@ I'm passionate about technology, software development, and building practical so
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/kavinash008.png" width="220" alt="Kavinash K GitHub Profile Picture"/>
-
+<img
+  src="./assets/kavinash-profile.jpeg"
+  width="230"
+  alt="Kavinash K - Professional Photo"
+/>
 <br/><br/>
 
 <strong>KAVINASH K</strong>
